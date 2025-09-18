@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>BOM Part 2 – Solutions</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: system-ui, sans-serif; line-height: 1.4; }
+    section { border: 1px solid #ccc; padding: 1rem; margin: 1rem 0; }
+    h2 { margin: 0 0 .5rem; font-size: 1.1rem; }
+    .row { display: flex; flex-wrap: wrap; gap: .5rem; }
+    button { padding: .5rem .75rem; cursor: pointer; }
+    small { color: #555; display:block; margin-top:.5rem;}
+    .hint { color:#444; }
+  </style>
+</head>
+<body>
+  <h1>BOM Part 2 – Solutions</h1>
+  <p class="hint">
+    Open DevTools → Console to see the logs.
+  </p>
+
+  <!-- 1) Dialogs -->
+  <section>
+    <h2>1) Dialogs</h2>
+    <div class="row">
+      <button id="alertBtn">Show Alert</button>
+      <button id="confirmBtn">Ask Confirm</button>
+      <button id="promptBtn">Ask Name (Prompt)</button>
+    </div>
+    <small>Tasks: alert, confirm, prompt (+ empty/cancel check).</small>
+  </section>
+
+  <!-- 2) Timers -->
+  <section>
+    <h2>2) Timers</h2>
+    <div class="row">
+      <button id="startCountdownBtn">Start 5s Countdown</button>
+      <button id="stopCountdownBtn">Stop Countdown</button>
+    </div>
+    <small>
+      Tasks: countdown with setInterval/clearInterval.
+    </small>
+  </section>
+
+  <!-- 3) Cookies -->
+  <section>
+    <h2>3) Cookies</h2>
+    <div class="row">
+      <button id="setCookieBtn">Set theme=dark (60s)</button>
+      <button id="showCookiesBtn">Show Cookies</button>
+      <button id="deleteCookieBtn">Delete theme</button>
+    </div>
+    <small>Tasks: set, read (if/else), delete cookie.</small>
+  </section>
+
+  <!-- 4) sessionStorage -->
+  <section>
+    <h2>4) sessionStorage</h2>
+    <div class="row">
+      <button id="saveSessionBtn">Save page=lessonBOM</button>
+      <button id="showSessionBtn">Show "page"</button>
+      <button id="clearSessionBtn">Clear Session</button>
+    </div>
+    <small>Tasks: set, get (if/else), clear.</small>
+  </section>
+
+  <!-- 5) localStorage -->
+  <section>
+    <h2>5) localStorage</h2>
+    <div class="row">
+      <button id="darkBtn">Dark Mode</button>
+      <button id="lightBtn">Light Mode</button>
+      <button id="showThemeBtn">Show Theme</button>
+      <button id="clearThemeBtn">Clear Theme</button>
+    </div>
+    <small>
+      Tasks: store theme, show if present, clear; applies body class.
+    </small>
+  </section>
+
+  <!-- Bonus -->
+  <section>
+    <h2>Bonus</h2>
+    <div class="row">
+      <button id="delayedStartBtn">
+        Delayed Start (2s) → 5 ticks
+      </button>
+      <button id="askColorAndRememberBtn">
+        Ask Favorite Color & Remember
+      </button>
+      <button id="showRememberedColorBtn">
+        Show Remembered Color
+      </button>
+      <button id="clearColorBtn">
+        Clear Remembered Color
+      </button>
+    </div>
+    <small>
+      Bonus: setTimeout + setInterval mix; remember color in localStorage.
+    </small>
+  </section>
+
+  <script src="./script.js"></script>
+</body>
+</html>
